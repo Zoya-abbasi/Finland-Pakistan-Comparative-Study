@@ -1,0 +1,40 @@
+
+## 8. Key Findings
+
+The comparative study produced the following findings:
+
+1. Economic Development:
+   Finland's average GDP per capita ($41,307) was substantially
+   higher than Pakistan's ($1,015).
+
+2. Economic Growth:
+   Pakistan recorded higher average GDP growth (3.88%) than
+   Finland (1.89%) during the selected period.
+
+3. Healthcare:
+   Finland's average life expectancy was 79.73 years, compared
+   with 64.15 years in Pakistan.
+
+4. Population:
+   Pakistan's average population growth (2.18%) was higher
+   than Finland's (0.33%).
+
+5. Education:
+   Finland recorded a higher average school enrollment ratio.
+   However, Finland's literacy-rate data was unavailable.
+
+6. Digital Development:
+   Finland's average internet usage (71.41%) was considerably
+   higher than Pakistan's (9.16%).
+
+7. Infrastructure:
+   Finland maintained 100% average electricity access, while
+   Pakistan's average was 85.11%.
+
+8. Employment:
+   Finland's recorded average unemployment rate was higher.
+   This indicator requires careful interpretation because
+   labor-market conditions differ between countries.
+
+Overall, the results show substantial differences in economic
+and social development between the two countries.

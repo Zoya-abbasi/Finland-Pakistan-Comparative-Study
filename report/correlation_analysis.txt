@@ -1,0 +1,26 @@
+
+## 7. Correlation Analysis
+
+Correlation heatmaps were generated separately for Finland and Pakistan.
+
+Pearson correlation was used to examine the strength and direction
+of linear relationships between the selected development indicators.
+
+Correlation values range from -1 to +1:
+
+- +1 indicates a perfect positive linear relationship.
+- -1 indicates a perfect negative linear relationship.
+- 0 indicates no linear correlation.
+
+The heatmaps provide a visual overview of relationships among
+economic, social, environmental, and infrastructure indicators.
+
+Two heatmaps were generated:
+1. Finland correlation heatmap.
+2. Pakistan correlation heatmap.
+
+Correlation does not establish causation. The results should be
+interpreted as statistical relationships rather than proof that
+one indicator causes changes in another.
+
+The heatmaps are available in the charts folder.

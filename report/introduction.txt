@@ -1,0 +1,24 @@
+
+# Finland vs Pakistan: Comparative Socio-Economic Development Study
+
+## 1. Introduction
+
+This study compares the socio-economic development of Finland and Pakistan
+using data obtained from the World Bank Open Data database.
+
+Finland represents a developed economy, while Pakistan represents a
+developing economy. The study examines changes in key development indicators
+over a 30-year period, from 1995 to 2024.
+
+The purpose is to understand differences in economic performance,
+education, healthcare, infrastructure, population trends, and digital access.
+
+## 2. Objectives
+
+- Compare the economic performance of Finland and Pakistan.
+- Examine differences in education and literacy indicators.
+- Compare life expectancy and population growth.
+- Analyze access to electricity and internet usage.
+- Study CO2 emissions and unemployment trends.
+- Identify relationships between socio-economic indicators.
+- Present findings through statistical summaries and visualizations.

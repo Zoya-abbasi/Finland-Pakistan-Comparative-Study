@@ -1,0 +1,46 @@
+
+## 5. Statistical Analysis
+
+The following average values were calculated for the period 1995–2024.
+
+### Economic Indicators
+
+- Finland's average GDP per capita was approximately $41,307.
+- Pakistan's average GDP per capita was approximately $1,015.
+- Pakistan's average GDP growth was 3.88%, compared with Finland's 1.89%.
+
+### Population and Healthcare
+
+- Finland's average life expectancy was 79.73 years.
+- Pakistan's average life expectancy was 64.15 years.
+- Finland's average population growth was 0.33%.
+- Pakistan's average population growth was 2.18%.
+
+### Education
+
+- Finland's average school enrollment ratio was 130.83%.
+- Pakistan's average school enrollment ratio was 32.65%.
+- Pakistan's average literacy rate was 54.78%.
+- Finland's literacy-rate data was unavailable in the selected dataset.
+
+### Infrastructure and Digital Access
+
+- Finland had 100% average access to electricity.
+- Pakistan had 85.11% average access to electricity.
+- Finland's average internet usage was 71.41%.
+- Pakistan's average internet usage was 9.16%.
+
+### Employment
+
+- Finland's average unemployment rate was 9.48%.
+- Pakistan's average unemployment rate was 2.16%.
+
+### Important Notes
+
+GDP per capita is measured in current US dollars and is not adjusted
+for inflation or purchasing power differences.
+
+School enrollment is a gross enrollment ratio, which can exceed 100%.
+
+Unemployment rates should be interpreted carefully because labor-market
+conditions and measurement methods can differ between countries.

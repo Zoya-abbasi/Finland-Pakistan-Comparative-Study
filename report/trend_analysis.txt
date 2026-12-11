@@ -1,0 +1,26 @@
+
+## 6. Comparative Trend Analysis
+
+Comparative line charts were generated for all 10 selected indicators
+to examine changes between 1995 and 2024.
+
+The charts show the following broad patterns:
+
+- GDP per capita: Finland maintained substantially higher values
+  than Pakistan throughout the study period.
+- GDP growth: Pakistan recorded a higher average growth rate,
+  although economic growth varied over time.
+- Population growth: Pakistan experienced considerably higher
+  population growth than Finland.
+- Life expectancy: Finland maintained higher life expectancy
+  throughout the observed period.
+- Literacy rate: Available observations were only found for Pakistan.
+- School enrollment: Finland recorded higher gross enrollment ratios.
+- Unemployment: Finland's recorded average unemployment rate
+  was higher than Pakistan's.
+- CO2 emissions: The charts allow comparison of per-person emissions.
+- Access to electricity: Finland remained at 100%, while Pakistan
+  showed improvement over the observed period.
+- Internet users: Finland had substantially higher internet usage.
+
+All 10 comparative charts are available in the charts folder.

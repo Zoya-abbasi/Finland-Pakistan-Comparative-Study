@@ -1,0 +1,474 @@
+Country,Country_Code,Year,Indicator,Value
+Finland,FIN,1995,Access to electricity,100.0
+Finland,FIN,1996,Access to electricity,100.0
+Finland,FIN,1997,Access to electricity,100.0
+Finland,FIN,1998,Access to electricity,100.0
+Finland,FIN,1999,Access to electricity,100.0
+Finland,FIN,2000,Access to electricity,100.0
+Finland,FIN,2001,Access to electricity,100.0
+Finland,FIN,2002,Access to electricity,100.0
+Finland,FIN,2003,Access to electricity,100.0
+Finland,FIN,2004,Access to electricity,100.0
+Finland,FIN,2005,Access to electricity,100.0
+Finland,FIN,2006,Access to electricity,100.0
+Finland,FIN,2007,Access to electricity,100.0
+Finland,FIN,2008,Access to electricity,100.0
+Finland,FIN,2009,Access to electricity,100.0
+Finland,FIN,2010,Access to electricity,100.0
+Finland,FIN,2011,Access to electricity,100.0
+Finland,FIN,2012,Access to electricity,100.0
+Finland,FIN,2013,Access to electricity,100.0
+Finland,FIN,2014,Access to electricity,100.0
+Finland,FIN,2015,Access to electricity,100.0
+Finland,FIN,2016,Access to electricity,100.0
+Finland,FIN,2017,Access to electricity,100.0
+Finland,FIN,2018,Access to electricity,100.0
+Finland,FIN,2019,Access to electricity,100.0
+Finland,FIN,2020,Access to electricity,100.0
+Finland,FIN,2021,Access to electricity,100.0
+Finland,FIN,2022,Access to electricity,100.0
+Finland,FIN,2023,Access to electricity,100.0
+Finland,FIN,2024,Access to electricity,100.0
+Finland,FIN,1995,GDP growth,4.23436710187066
+Finland,FIN,1996,GDP growth,3.66265716987186
+Finland,FIN,1997,GDP growth,6.39770068404337
+Finland,FIN,1998,GDP growth,5.45427021765444
+Finland,FIN,1999,GDP growth,4.38928070374669
+Finland,FIN,2000,GDP growth,5.75373770498848
+Finland,FIN,2001,GDP growth,2.64026205699308
+Finland,FIN,2002,GDP growth,1.68732644358099
+Finland,FIN,2003,GDP growth,2.01179992738312
+Finland,FIN,2004,GDP growth,4.00537952277651
+Finland,FIN,2005,GDP growth,2.77730918518017
+Finland,FIN,2006,GDP growth,4.01957326515895
+Finland,FIN,2007,GDP growth,5.31280176694145
+Finland,FIN,2008,GDP growth,0.784431235717051
+Finland,FIN,2009,GDP growth,-8.07603116552393
+Finland,FIN,2010,GDP growth,3.1682879121621
+Finland,FIN,2011,GDP growth,2.39039455396828
+Finland,FIN,2012,GDP growth,-1.52284013040689
+Finland,FIN,2013,GDP growth,-0.979741024949618
+Finland,FIN,2014,GDP growth,-0.4780684247837
+Finland,FIN,2015,GDP growth,0.466503766322674
+Finland,FIN,2016,GDP growth,2.57193414898754
+Finland,FIN,2017,GDP growth,3.30337003591039
+Finland,FIN,2018,GDP growth,1.19297759742292
+Finland,FIN,2019,GDP growth,1.34973845741737
+Finland,FIN,2020,GDP growth,-2.49103605535707
+Finland,FIN,2021,GDP growth,2.67634641498897
+Finland,FIN,2022,GDP growth,0.763041912763526
+Finland,FIN,2023,GDP growth,-1.28973484453397
+Finland,FIN,2024,GDP growth,0.374566568538427
+Finland,FIN,1995,GDP per capita,26246.2743214462
+Finland,FIN,1996,GDP per capita,25756.6777073618
+Finland,FIN,1997,GDP per capita,24682.29083271
+Finland,FIN,1998,GDP per capita,25999.9861694953
+Finland,FIN,1999,GDP per capita,26180.4128562349
+Finland,FIN,2000,GDP per capita,24335.9225082659
+Finland,FIN,2001,GDP per capita,24965.202996776
+Finland,FIN,2002,GDP per capita,26989.389260959
+Finland,FIN,2003,GDP per capita,32920.0857192568
+Finland,FIN,2004,GDP per capita,37768.1334202029
+Finland,FIN,2005,GDP per capita,39049.8703780223
+Finland,FIN,2006,GDP per capita,41214.0187765069
+Finland,FIN,2007,GDP per capita,48473.0240091455
+Finland,FIN,2008,GDP per capita,53769.4726240385
+Finland,FIN,2009,GDP per capita,47478.3495310999
+Finland,FIN,2010,GDP per capita,46506.2919016566
+Finland,FIN,2011,GDP per capita,51060.3242589767
+Finland,FIN,2012,GDP per capita,47551.6740841369
+Finland,FIN,2013,GDP per capita,49691.0145200739
+Finland,FIN,2014,GDP per capita,50073.7760815871
+Finland,FIN,2015,GDP per capita,42560.3456767103
+Finland,FIN,2016,GDP per capita,43451.2562442158
+Finland,FIN,2017,GDP per capita,46085.0174739036
+Finland,FIN,2018,GDP per capita,49654.2497035329
+Finland,FIN,2019,GDP per capita,48358.1807773701
+Finland,FIN,2020,GDP per capita,48828.6846862799
+Finland,FIN,2021,GDP per capita,53099.1351400148
+Finland,FIN,2022,GDP per capita,50440.560224974
+Finland,FIN,2023,GDP per capita,52864.6931581216
+Finland,FIN,2024,GDP per capita,53155.5451165897
+Finland,FIN,1995,Internet users,13.9
+Finland,FIN,1996,Internet users,16.8
+Finland,FIN,1997,Internet users,19.5
+Finland,FIN,1998,Internet users,25.5
+Finland,FIN,1999,Internet users,32.3
+Finland,FIN,2000,Internet users,37.2484617371121
+Finland,FIN,2001,Internet users,43.1053633522263
+Finland,FIN,2002,Internet users,62.43
+Finland,FIN,2003,Internet users,69.22
+Finland,FIN,2004,Internet users,72.39
+Finland,FIN,2005,Internet users,74.48
+Finland,FIN,2006,Internet users,79.66
+Finland,FIN,2007,Internet users,80.78
+Finland,FIN,2008,Internet users,83.67
+Finland,FIN,2009,Internet users,82.49
+Finland,FIN,2010,Internet users,86.89
+Finland,FIN,2011,Internet users,88.70999491353
+Finland,FIN,2012,Internet users,89.879997974222
+Finland,FIN,2013,Internet users,91.5144
+Finland,FIN,2014,Internet users,86.5303927529377
+Finland,FIN,2015,Internet users,86.4221333325445
+Finland,FIN,2016,Internet users,87.7036499599455
+Finland,FIN,2017,Internet users,87.4689290730615
+Finland,FIN,2018,Internet users,88.8899599985585
+Finland,FIN,2019,Internet users,89.6073851129779
+Finland,FIN,2020,Internet users,92.17027106
+Finland,FIN,2021,Internet users,92.80806082
+Finland,FIN,2022,Internet users,92.98879471
+Finland,FIN,2023,Internet users,93.51385075
+Finland,FIN,2024,Internet users,93.72405196
+Finland,FIN,1995,Life expectancy,76.409512195122
+Finland,FIN,1996,Life expectancy,76.6934146341464
+Finland,FIN,1997,Life expectancy,76.8785365853659
+Finland,FIN,1998,Life expectancy,77.0907317073171
+Finland,FIN,1999,Life expectancy,77.2912195121951
+Finland,FIN,2000,Life expectancy,77.4658536585366
+Finland,FIN,2001,Life expectancy,77.9658536585366
+Finland,FIN,2002,Life expectancy,78.119512195122
+Finland,FIN,2003,Life expectancy,78.3682926829268
+Finland,FIN,2004,Life expectancy,78.7146341463415
+Finland,FIN,2005,Life expectancy,78.8170731707317
+Finland,FIN,2006,Life expectancy,79.2146341463415
+Finland,FIN,2007,Life expectancy,79.2634146341464
+Finland,FIN,2008,Life expectancy,79.5682926829268
+Finland,FIN,2009,Life expectancy,79.719512195122
+Finland,FIN,2010,Life expectancy,79.8707317073171
+Finland,FIN,2011,Life expectancy,80.4707317073171
+Finland,FIN,2012,Life expectancy,80.6268292682927
+Finland,FIN,2013,Life expectancy,80.9756097560976
+Finland,FIN,2014,Life expectancy,81.1804878048781
+Finland,FIN,2015,Life expectancy,81.4804878048781
+Finland,FIN,2016,Life expectancy,81.4292682926829
+Finland,FIN,2017,Life expectancy,81.6317073170732
+Finland,FIN,2018,Life expectancy,81.7341463414634
+Finland,FIN,2019,Life expectancy,81.9829268292683
+Finland,FIN,2020,Life expectancy,81.9317073170732
+Finland,FIN,2021,Life expectancy,81.8853658536585
+Finland,FIN,2022,Life expectancy,81.1878048780488
+Finland,FIN,2023,Life expectancy,81.5853658536585
+Finland,FIN,2024,Life expectancy,82.3365853658537
+Finland,FIN,1995,Population growth,0.381655333457214
+Finland,FIN,1996,Population growth,0.328037913627481
+Finland,FIN,1997,Population growth,0.297377330426395
+Finland,FIN,1998,Population growth,0.265472962436301
+Finland,FIN,1999,Population growth,0.232116249119004
+Finland,FIN,2000,Population growth,0.2076065154133
+Finland,FIN,2001,Population growth,0.227687341886374
+Finland,FIN,2002,Population growth,0.242381050233372
+Finland,FIN,2003,Population growth,0.238457240068217
+Finland,FIN,2004,Population growth,0.290350361518584
+Finland,FIN,2005,Population growth,0.342248594286999
+Finland,FIN,2006,Population growth,0.383777136305104
+Finland,FIN,2007,Population growth,0.425429832100631
+Finland,FIN,2008,Population growth,0.465549284507694
+Finland,FIN,2009,Population growth,0.478246393482911
+Finland,FIN,2010,Population growth,0.457494535465831
+Finland,FIN,2011,Population growth,0.463558707499131
+Finland,FIN,2012,Population growth,0.475809486683209
+Finland,FIN,2013,Population growth,0.460723772785295
+Finland,FIN,2014,Population growth,0.413560207519414
+Finland,FIN,2015,Population growth,0.329383885818507
+Finland,FIN,2016,Population growth,0.287421401687637
+Finland,FIN,2017,Population growth,0.234670531705453
+Finland,FIN,2018,Population growth,0.132641040791912
+Finland,FIN,2019,Population growth,0.110191690491055
+Finland,FIN,2020,Population growth,0.143641197212847
+Finland,FIN,2021,Population growth,0.207288594407348
+Finland,FIN,2022,Population growth,0.271944526506117
+Finland,FIN,2023,Population growth,0.499192375381062
+Finland,FIN,2024,Population growth,0.642640054363343
+Finland,FIN,2001,School enrollment,128.174865722656
+Finland,FIN,2002,School enrollment,129.487838745117
+Finland,FIN,2003,School enrollment,132.235412597656
+Finland,FIN,2004,School enrollment,110.782669067383
+Finland,FIN,2005,School enrollment,111.326103210449
+Finland,FIN,2006,School enrollment,110.277038574219
+Finland,FIN,2007,School enrollment,109.042900085449
+Finland,FIN,2008,School enrollment,108.298301696777
+Finland,FIN,2009,School enrollment,107.702293395996
+Finland,FIN,2010,School enrollment,108.609390258789
+Finland,FIN,2011,School enrollment,109.248931884766
+Finland,FIN,2012,School enrollment,109.962677001953
+Finland,FIN,2013,School enrollment,145.653442382812
+Finland,FIN,2014,School enrollment,147.413314819336
+Finland,FIN,2015,School enrollment,150.819213867188
+Finland,FIN,2016,School enrollment,152.471435546875
+Finland,FIN,2017,School enrollment,153.583709716797
+Finland,FIN,2018,School enrollment,153.651428222656
+Finland,FIN,2019,School enrollment,144.613204956055
+Finland,FIN,2020,School enrollment,143.122909545898
+Finland,FIN,2021,School enrollment,143.361343383789
+Finland,FIN,2022,School enrollment,144.852462768555
+Finland,FIN,2023,School enrollment,142.861724853516
+Finland,FIN,2024,School enrollment,142.395156860352
+Finland,FIN,1995,Unemployment,17.005
+Finland,FIN,1996,Unemployment,15.572
+Finland,FIN,1997,Unemployment,14.967
+Finland,FIN,1998,Unemployment,13.214
+Finland,FIN,1999,Unemployment,11.693
+Finland,FIN,2000,Unemployment,11.134
+Finland,FIN,2001,Unemployment,10.29
+Finland,FIN,2002,Unemployment,10.423
+Finland,FIN,2003,Unemployment,10.469
+Finland,FIN,2004,Unemployment,10.358
+Finland,FIN,2005,Unemployment,9.602
+Finland,FIN,2006,Unemployment,8.935
+Finland,FIN,2007,Unemployment,6.854
+Finland,FIN,2008,Unemployment,6.369
+Finland,FIN,2009,Unemployment,8.249
+Finland,FIN,2010,Unemployment,8.394
+Finland,FIN,2011,Unemployment,7.781
+Finland,FIN,2012,Unemployment,7.689
+Finland,FIN,2013,Unemployment,8.193
+Finland,FIN,2014,Unemployment,8.663
+Finland,FIN,2015,Unemployment,9.376
+Finland,FIN,2016,Unemployment,8.818
+Finland,FIN,2017,Unemployment,8.64
+Finland,FIN,2018,Unemployment,7.361
+Finland,FIN,2019,Unemployment,6.695
+Finland,FIN,2020,Unemployment,7.759
+Finland,FIN,2021,Unemployment,7.617
+Finland,FIN,2022,Unemployment,6.719
+Finland,FIN,2023,Unemployment,7.149
+Finland,FIN,2024,Unemployment,8.4
+Pakistan,PAK,1998,Access to electricity,70.46
+Pakistan,PAK,1999,Access to electricity,70.2653503417969
+Pakistan,PAK,2000,Access to electricity,72.8
+Pakistan,PAK,2001,Access to electricity,73.9
+Pakistan,PAK,2002,Access to electricity,74.9
+Pakistan,PAK,2003,Access to electricity,76.0
+Pakistan,PAK,2004,Access to electricity,77.0
+Pakistan,PAK,2005,Access to electricity,78.1
+Pakistan,PAK,2006,Access to electricity,79.1
+Pakistan,PAK,2007,Access to electricity,80.2
+Pakistan,PAK,2008,Access to electricity,81.4
+Pakistan,PAK,2009,Access to electricity,82.5
+Pakistan,PAK,2010,Access to electricity,87.1
+Pakistan,PAK,2011,Access to electricity,87.8
+Pakistan,PAK,2012,Access to electricity,88.6
+Pakistan,PAK,2013,Access to electricity,89.3
+Pakistan,PAK,2014,Access to electricity,90.1
+Pakistan,PAK,2015,Access to electricity,91.0
+Pakistan,PAK,2016,Access to electricity,91.8
+Pakistan,PAK,2017,Access to electricity,92.7
+Pakistan,PAK,2018,Access to electricity,93.4
+Pakistan,PAK,2019,Access to electricity,93.9
+Pakistan,PAK,2020,Access to electricity,94.5
+Pakistan,PAK,2021,Access to electricity,94.9
+Pakistan,PAK,2022,Access to electricity,95.0
+Pakistan,PAK,2023,Access to electricity,95.6
+Pakistan,PAK,2024,Access to electricity,95.7
+Pakistan,PAK,1995,GDP growth,4.96260914623281
+Pakistan,PAK,1996,GDP growth,4.84658128681654
+Pakistan,PAK,1997,GDP growth,1.01439601077892
+Pakistan,PAK,1998,GDP growth,2.55023429817393
+Pakistan,PAK,1999,GDP growth,3.66013273943236
+Pakistan,PAK,2000,GDP growth,4.2600880111325
+Pakistan,PAK,2001,GDP growth,3.65135017083765
+Pakistan,PAK,2002,GDP growth,2.59481668445784
+Pakistan,PAK,2003,GDP growth,5.40131087314342
+Pakistan,PAK,2004,GDP growth,7.83125556961251
+Pakistan,PAK,2005,GDP growth,7.2765744364722
+Pakistan,PAK,2006,GDP growth,6.05163767569996
+Pakistan,PAK,2007,GDP growth,4.4448143398844
+Pakistan,PAK,2008,GDP growth,2.1204410433083
+Pakistan,PAK,2009,GDP growth,3.47255059567348
+Pakistan,PAK,2010,GDP growth,1.50171752152883
+Pakistan,PAK,2011,GDP growth,2.68011685421705
+Pakistan,PAK,2012,GDP growth,3.02758391088629
+Pakistan,PAK,2013,GDP growth,4.36686504978387
+Pakistan,PAK,2014,GDP growth,4.11642817161422
+Pakistan,PAK,2015,GDP growth,4.21794209572506
+Pakistan,PAK,2016,GDP growth,6.57383828511043
+Pakistan,PAK,2017,GDP growth,4.43262590683975
+Pakistan,PAK,2018,GDP growth,6.15170261099519
+Pakistan,PAK,2019,GDP growth,2.49763692943365
+Pakistan,PAK,2020,GDP growth,-1.27408744338709
+Pakistan,PAK,2021,GDP growth,6.51388575852702
+Pakistan,PAK,2022,GDP growth,4.7781068690358
+Pakistan,PAK,2023,GDP growth,-0.414935997088406
+Pakistan,PAK,2024,GDP growth,3.08176295579301
+Pakistan,PAK,1995,GDP per capita,450.550279346206
+Pakistan,PAK,1996,GDP per capita,456.996961832943
+Pakistan,PAK,1997,GDP per capita,438.030942680153
+Pakistan,PAK,1998,GDP per capita,424.453697798497
+Pakistan,PAK,1999,GDP per capita,418.249257055367
+Pakistan,PAK,2000,GDP per capita,642.338346499898
+Pakistan,PAK,2001,GDP per capita,609.939506905073
+Pakistan,PAK,2002,GDP per capita,599.937345723927
+Pakistan,PAK,2003,GDP per capita,672.44178669894
+Pakistan,PAK,2004,GDP per capita,771.902247348954
+Pakistan,PAK,2005,GDP per capita,827.619861189926
+Pakistan,PAK,2006,GDP per capita,900.873564984808
+Pakistan,PAK,2007,GDP per capita,998.090114197524
+Pakistan,PAK,2008,GDP per capita,1067.04324565284
+Pakistan,PAK,2009,GDP per capita,963.788066395225
+Pakistan,PAK,2010,GDP per capita,987.304571124485
+Pakistan,PAK,2011,GDP per capita,1131.73513834324
+Pakistan,PAK,2012,GDP per capita,1204.36475491585
+Pakistan,PAK,2013,GDP per capita,1225.4340119198
+Pakistan,PAK,2014,GDP per capita,1266.61340849959
+Pakistan,PAK,2015,GDP per capita,1380.47020838317
+Pakistan,PAK,2016,GDP per capita,1424.69161195897
+Pakistan,PAK,2017,GDP per capita,1519.23459514248
+Pakistan,PAK,2018,GDP per capita,1569.33814626355
+Pakistan,PAK,2019,GDP per capita,1390.41690981745
+Pakistan,PAK,2020,GDP per capita,1278.39735206896
+Pakistan,PAK,2021,GDP per capita,1455.31922370186
+Pakistan,PAK,2022,GDP per capita,1538.3228133171
+Pakistan,PAK,2023,GDP per capita,1360.32417758419
+Pakistan,PAK,2024,GDP per capita,1479.47755241191
+Pakistan,PAK,1995,Internet users,0.000123
+Pakistan,PAK,1996,Internet users,0.00299
+Pakistan,PAK,1997,Internet users,0.0275
+Pakistan,PAK,1998,Internet users,0.0439
+Pakistan,PAK,1999,Internet users,0.0554
+Pakistan,PAK,2001,Internet users,1.31855077925626
+Pakistan,PAK,2002,Internet users,2.57742673683831
+Pakistan,PAK,2003,Internet users,5.04115812592502
+Pakistan,PAK,2004,Internet users,6.16432098534156
+Pakistan,PAK,2005,Internet users,6.332300186
+Pakistan,PAK,2006,Internet users,6.5
+Pakistan,PAK,2007,Internet users,6.800000191
+Pakistan,PAK,2008,Internet users,7.0
+Pakistan,PAK,2009,Internet users,7.5
+Pakistan,PAK,2010,Internet users,8.0
+Pakistan,PAK,2011,Internet users,8.0
+Pakistan,PAK,2012,Internet users,8.100000381
+Pakistan,PAK,2013,Internet users,9.0
+Pakistan,PAK,2014,Internet users,10.0
+Pakistan,PAK,2015,Internet users,11.0
+Pakistan,PAK,2016,Internet users,12.385446763381
+Pakistan,PAK,2017,Internet users,13.77999973
+Pakistan,PAK,2018,Internet users,15.34000015
+Pakistan,PAK,2019,Internet users,17.070901719916
+Pakistan,PAK,2020,Internet users,18.935
+Pakistan,PAK,2024,Internet users,57.253
+Pakistan,PAK,1995,Life expectancy,60.273
+Pakistan,PAK,1996,Life expectancy,60.466
+Pakistan,PAK,1997,Life expectancy,60.623
+Pakistan,PAK,1998,Life expectancy,61.134
+Pakistan,PAK,1999,Life expectancy,61.54
+Pakistan,PAK,2000,Life expectancy,61.903
+Pakistan,PAK,2001,Life expectancy,62.241
+Pakistan,PAK,2002,Life expectancy,62.556
+Pakistan,PAK,2003,Life expectancy,62.834
+Pakistan,PAK,2004,Life expectancy,63.097
+Pakistan,PAK,2005,Life expectancy,62.416
+Pakistan,PAK,2006,Life expectancy,63.624
+Pakistan,PAK,2007,Life expectancy,63.807
+Pakistan,PAK,2008,Life expectancy,64.002
+Pakistan,PAK,2009,Life expectancy,64.206
+Pakistan,PAK,2010,Life expectancy,64.378
+Pakistan,PAK,2011,Life expectancy,64.659
+Pakistan,PAK,2012,Life expectancy,64.883
+Pakistan,PAK,2013,Life expectancy,65.129
+Pakistan,PAK,2014,Life expectancy,65.374
+Pakistan,PAK,2015,Life expectancy,65.641
+Pakistan,PAK,2016,Life expectancy,65.943
+Pakistan,PAK,2017,Life expectancy,66.223
+Pakistan,PAK,2018,Life expectancy,66.481
+Pakistan,PAK,2019,Life expectancy,66.729
+Pakistan,PAK,2020,Life expectancy,65.701
+Pakistan,PAK,2021,Life expectancy,65.773
+Pakistan,PAK,2022,Life expectancy,67.417
+Pakistan,PAK,2023,Life expectancy,67.649
+Pakistan,PAK,2024,Life expectancy,67.799
+Pakistan,PAK,1998,Literacy rate,42.7000007629395
+Pakistan,PAK,2005,Literacy rate,49.8699989318848
+Pakistan,PAK,2006,Literacy rate,54.1500015258789
+Pakistan,PAK,2007,Literacy rate,52.1399993896484
+Pakistan,PAK,2008,Literacy rate,55.5299987792969
+Pakistan,PAK,2009,Literacy rate,54.8899993896484
+Pakistan,PAK,2010,Literacy rate,55.3800010681152
+Pakistan,PAK,2011,Literacy rate,54.7400016784668
+Pakistan,PAK,2012,Literacy rate,56.7599983215332
+Pakistan,PAK,2013,Literacy rate,55.5900001525879
+Pakistan,PAK,2014,Literacy rate,56.9799995422363
+Pakistan,PAK,2017,Literacy rate,59.1300010681152
+Pakistan,PAK,2018,Literacy rate,57.0099983215332
+Pakistan,PAK,2019,Literacy rate,58.0
+Pakistan,PAK,2021,Literacy rate,58.8600006103516
+Pakistan,PAK,1995,Population growth,2.89031173222832
+Pakistan,PAK,1996,Population growth,2.9106898704011
+Pakistan,PAK,1997,Population growth,2.82827034753681
+Pakistan,PAK,1998,Population growth,2.76128567260809
+Pakistan,PAK,1999,Population growth,2.7219371038823
+Pakistan,PAK,2000,Population growth,2.82475983542412
+Pakistan,PAK,2001,Population growth,2.79615830892104
+Pakistan,PAK,2002,Population growth,2.45080308981688
+Pakistan,PAK,2003,Population growth,2.35391613887513
+Pakistan,PAK,2004,Population growth,2.4680911760913
+Pakistan,PAK,2005,Population growth,2.40377350441569
+Pakistan,PAK,2006,Population growth,2.3820052866049
+Pakistan,PAK,2007,Population growth,2.6420312522935
+Pakistan,PAK,2008,Population growth,2.67715693120755
+Pakistan,PAK,2009,Population growth,2.5412831091032
+Pakistan,PAK,2010,Population growth,2.47081701538021
+Pakistan,PAK,2011,Population growth,2.23690940334662
+Pakistan,PAK,2012,Population growth,1.90619981284679
+Pakistan,PAK,2013,Population growth,1.62722414834854
+Pakistan,PAK,2014,Population growth,1.50032405388564
+Pakistan,PAK,2015,Population growth,1.40250113589189
+Pakistan,PAK,2016,Population growth,1.30216393815952
+Pakistan,PAK,2017,Population growth,1.41409990353131
+Pakistan,PAK,2018,Population growth,1.62371483290292
+Pakistan,PAK,2019,Population growth,1.69187124669657
+Pakistan,PAK,2020,Population growth,1.80375141301202
+Pakistan,PAK,2021,Population growth,1.8867779716011
+Pakistan,PAK,2022,Population growth,1.74799739792983
+Pakistan,PAK,2023,Population growth,1.54880458608849
+Pakistan,PAK,2024,Population growth,1.50959876314033
+Pakistan,PAK,2003,School enrollment,19.8385200500488
+Pakistan,PAK,2004,School enrollment,21.7634296417236
+Pakistan,PAK,2005,School enrollment,22.6038208007812
+Pakistan,PAK,2006,School enrollment,27.2463207244873
+Pakistan,PAK,2007,School enrollment,29.0634307861328
+Pakistan,PAK,2008,School enrollment,29.1768093109131
+Pakistan,PAK,2009,School enrollment,29.0589694976807
+Pakistan,PAK,2010,School enrollment,29.2962900661933
+Pakistan,PAK,2011,School enrollment,29.7271460529531
+Pakistan,PAK,2012,School enrollment,30.6300201416016
+Pakistan,PAK,2013,School enrollment,31.544819132504
+Pakistan,PAK,2014,School enrollment,32.6573427323505
+Pakistan,PAK,2015,School enrollment,34.6741466548496
+Pakistan,PAK,2016,School enrollment,35.8643246680809
+Pakistan,PAK,2017,School enrollment,35.3224248744451
+Pakistan,PAK,2018,School enrollment,37.1466063259079
+Pakistan,PAK,2019,School enrollment,38.7511552822907
+Pakistan,PAK,2021,School enrollment,40.2578898404389
+Pakistan,PAK,2022,School enrollment,40.4177656413012
+Pakistan,PAK,2023,School enrollment,42.2911451386891
+Pakistan,PAK,2024,School enrollment,48.2805022055997
+Pakistan,PAK,1995,Unemployment,0.611
+Pakistan,PAK,1996,Unemployment,0.6
+Pakistan,PAK,1997,Unemployment,0.611
+Pakistan,PAK,1998,Unemployment,0.62
+Pakistan,PAK,1999,Unemployment,0.625
+Pakistan,PAK,2000,Unemployment,0.614
+Pakistan,PAK,2001,Unemployment,0.611
+Pakistan,PAK,2002,Unemployment,0.615
+Pakistan,PAK,2003,Unemployment,0.612
+Pakistan,PAK,2004,Unemployment,0.598
+Pakistan,PAK,2005,Unemployment,0.583
+Pakistan,PAK,2006,Unemployment,0.582
+Pakistan,PAK,2007,Unemployment,0.398
+Pakistan,PAK,2008,Unemployment,0.423
+Pakistan,PAK,2009,Unemployment,0.535
+Pakistan,PAK,2010,Unemployment,0.653
+Pakistan,PAK,2011,Unemployment,0.796
+Pakistan,PAK,2012,Unemployment,3.667
+Pakistan,PAK,2013,Unemployment,2.954
+Pakistan,PAK,2014,Unemployment,1.827
+Pakistan,PAK,2015,Unemployment,3.566
+Pakistan,PAK,2016,Unemployment,2.285
+Pakistan,PAK,2017,Unemployment,3.204
+Pakistan,PAK,2018,Unemployment,4.083
+Pakistan,PAK,2019,Unemployment,4.83
+Pakistan,PAK,2020,Unemployment,5.994
+Pakistan,PAK,2021,Unemployment,6.338
+Pakistan,PAK,2022,Unemployment,5.291
+Pakistan,PAK,2023,Unemployment,5.237
+Pakistan,PAK,2024,Unemployment,5.492

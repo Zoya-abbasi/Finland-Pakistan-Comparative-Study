@@ -1,0 +1,26 @@
+
+## 9. Conclusion
+
+This study compared the socio-economic development of Finland and
+Pakistan using 10 World Bank indicators over the period 1995–2024.
+
+The analysis highlights substantial differences between the two
+countries in GDP per capita, life expectancy, education, electricity
+access, and internet usage.
+
+Finland demonstrated stronger performance across several social,
+economic, and infrastructure indicators. Pakistan recorded higher
+average GDP growth and population growth during the selected period.
+
+The study also demonstrated how Python-based data collection,
+cleaning, statistical analysis, and visualization can be used to
+compare development patterns between countries.
+
+Some limitations should be considered. Missing observations,
+particularly for literacy rate, restricted comparisons for certain
+indicators. GDP per capita was measured in current US dollars,
+and correlation results do not establish causation.
+
+Overall, this comparative study provides an overview of the
+different development patterns of Finland and Pakistan and
+demonstrates the value of World Bank data for socio-economic analysis.

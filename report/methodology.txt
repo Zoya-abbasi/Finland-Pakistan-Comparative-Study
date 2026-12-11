@@ -1,0 +1,48 @@
+
+## 3. Data Sources and Methodology
+
+### Data Source
+The data used in this study was collected from the World Bank Open Data
+database through its public API.
+
+Website: https://data.worldbank.org/
+
+### Countries Selected
+- Finland (FIN): Developed economy.
+- Pakistan (PAK): Developing economy.
+
+### Time Period
+1995–2024 (30 years).
+
+### Development Indicators
+A total of 10 indicators were selected:
+
+1. GDP per capita
+2. GDP growth
+3. Population growth
+4. Life expectancy
+5. Literacy rate
+6. School enrollment
+7. Unemployment
+8. CO2 emissions
+9. Access to electricity
+10. Internet users
+
+### Methodology
+Data was collected programmatically using Python and the World Bank API.
+The dataset was converted into a Pandas DataFrame.
+
+Missing values were identified and documented. Rows with missing indicator
+values were removed to create a cleaned dataset.
+
+Exploratory Data Analysis (EDA) was performed using statistical summaries,
+comparative trend charts, and correlation heatmaps.
+
+### Tools and Libraries
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Requests
+- Jupyter Notebook

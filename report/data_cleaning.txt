@@ -1,0 +1,43 @@
+
+## 4. Data Collection and Cleaning
+
+### Original Dataset
+The initial dataset contained 540 records and 5 columns:
+- Country
+- Country Code
+- Year
+- Indicator
+- Value
+
+The dataset covered two countries, 10 indicators, and 30 years.
+
+### Missing Values
+A total of 67 missing values were identified in the original dataset.
+
+Important observations:
+- Finland had no available literacy-rate observations.
+- Pakistan had 15 missing literacy-rate observations.
+- Some missing values were also found in school enrollment,
+  access to electricity, and internet usage.
+
+### Cleaning Process
+The following steps were performed:
+
+1. Created a copy of the original dataset.
+2. Removed rows with missing indicator values.
+3. Sorted records by country, indicator, and year.
+4. Reset the DataFrame index.
+5. Verified that no missing values remained.
+
+### Final Cleaned Dataset
+- Original records: 540
+- Missing-value records removed: 67
+- Final cleaned records: 473
+- Finland records: 234
+- Pakistan records: 239
+- Remaining missing values: 0
+
+The cleaned dataset was saved as:
+finland_pakistan_cleaned_data.csv
+
+The missing-value report was saved separately for reference.
